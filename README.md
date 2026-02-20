@@ -136,6 +136,6 @@ This project shows how machine learning can assist banks in automating and optim
 
 ## 👨‍💻 Author
 
-**Aashutosh Yadav**  
+**Aayush Chouhan**  
 National Institute of Technology, Bhopal  
 *Data Science Enthusiast | ML Developer | Analytics Explorer*
